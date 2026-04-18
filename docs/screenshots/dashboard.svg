@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#efe1cf"/>
+  <rect x="40" y="32" width="1120" height="74" rx="24" fill="#f7f1e8"/>
+  <text x="78" y="78" font-family="Georgia, serif" font-size="34" fill="#111111">Book Intelligence Platform</text>
+  <rect x="60" y="140" width="680" height="220" rx="34" fill="#111111"/>
+  <text x="100" y="198" font-family="Georgia, serif" font-size="44" fill="#f7f1e8">Index books, generate insights,</text>
+  <text x="100" y="248" font-family="Georgia, serif" font-size="44" fill="#f7f1e8">and answer with citations.</text>
+  <rect x="780" y="140" width="360" height="220" rx="34" fill="#ffffff" fill-opacity="0.8"/>
+  <text x="815" y="192" font-family="Arial, sans-serif" font-size="28" fill="#111111">Ingest Books</text>
+  <rect x="815" y="220" width="290" height="42" rx="16" fill="#f7f1e8"/>
+  <rect x="815" y="276" width="290" height="42" rx="16" fill="#f7f1e8"/>
+  <rect x="815" y="332" width="290" height="42" rx="16" fill="#111111"/>
+  <text x="905" y="360" font-family="Arial, sans-serif" font-size="16" fill="#f7f1e8">Upload and Process</text>
+  <rect x="60" y="392" width="1080" height="248" rx="34" fill="#ffffff" fill-opacity="0.78"/>
+  <rect x="92" y="452" width="490" height="148" rx="28" fill="#f7f1e8"/>
+  <rect x="618" y="452" width="490" height="148" rx="28" fill="#f7f1e8"/>
+  <text x="114" y="504" font-family="Georgia, serif" font-size="28" fill="#111111">To Kill a Mockingbird</text>
+  <text x="640" y="504" font-family="Georgia, serif" font-size="28" fill="#111111">1984</text>
+</svg>
+

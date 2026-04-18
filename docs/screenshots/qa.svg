@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#efe1cf"/>
+  <rect x="60" y="60" width="660" height="580" rx="36" fill="#ffffff" fill-opacity="0.82"/>
+  <rect x="760" y="60" width="380" height="580" rx="36" fill="#ffffff" fill-opacity="0.82"/>
+  <text x="98" y="118" font-family="Georgia, serif" font-size="36" fill="#111111">Ask The Book Corpus</text>
+  <rect x="98" y="150" width="584" height="48" rx="18" fill="#f7f1e8"/>
+  <rect x="98" y="218" width="584" height="154" rx="24" fill="#f7f1e8"/>
+  <rect x="98" y="392" width="180" height="48" rx="18" fill="#111111"/>
+  <rect x="98" y="470" width="584" height="132" rx="24" fill="#f7f1e8"/>
+  <text x="796" y="118" font-family="Georgia, serif" font-size="36" fill="#111111">Chat History</text>
+  <rect x="796" y="160" width="308" height="120" rx="24" fill="#f7f1e8"/>
+  <rect x="796" y="304" width="308" height="120" rx="24" fill="#f7f1e8"/>
+  <rect x="796" y="448" width="308" height="120" rx="24" fill="#f7f1e8"/>
+</svg>
