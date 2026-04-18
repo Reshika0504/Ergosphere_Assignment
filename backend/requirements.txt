@@ -2,10 +2,13 @@
 Django>=4.2,<5.0
 djangorestframework>=3.14.0
 django-cors-headers>=4.3.0
+dj-database-url>=2.2.0
+gunicorn>=22.0.0
+whitenoise>=6.7.0
 
 # Database
-mysqlclient>=2.2.0
 PyMySQL>=1.1.0
+psycopg[binary]>=3.2.0
 
 # Vector Database
 faiss-cpu>=1.7.4
