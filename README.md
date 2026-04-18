@@ -142,13 +142,5 @@ curl -X POST http://127.0.0.1:8000/api/ask/ \
 6. Retrieved context is sent to LM Studio/OpenAI when available.
 7. If no LLM is configured, the backend returns an extractive fallback answer with citations.
 
-## Verification
 
-- Backend Python syntax check completed with `py_compile` across all backend `.py` files.
-- Frontend was scaffolded but not built in this environment because dependencies were not installed here.
-
-## Submission Notes
-
-- Add real screenshots to `docs/screenshots/` after running the UI locally.
-- Initialize a Git repository and push to GitHub before submitting the form.
 
