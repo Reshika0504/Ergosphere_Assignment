@@ -34,32 +34,6 @@ frontend/
 README.md
 ```
 
-## Render Deployment
-
-This repo is now set up for a single-service Render deploy:
-
-- Render builds the React frontend inside the Docker image.
-- Django serves the compiled frontend and `/api/*` from the same domain.
-- Render Postgres is provisioned through `render.yaml`.
-- A persistent disk stores the FAISS vector index and Hugging Face cache between deploys.
-
-### Deploy Steps
-
-1. Push this repository to GitHub.
-2. In Render, create a new Blueprint and point it at this repo.
-3. Render will detect `render.yaml` and provision:
-   - `book-intelligence-platform` web service
-   - `book-intelligence-platform-db` Postgres database
-4. Set `OPENAI_API_KEY` during blueprint creation only if you want OpenAI-backed answers. The app still works without it.
-5. After the initial deploy, open `https://book-intelligence-platform.onrender.com`.
-
-### Render Notes
-
-- The backend runs migrations and `collectstatic` on startup.
-- The frontend uses same-origin `/api`, so no separate frontend service is required.
-- `ENABLE_TRANSFORMER_EMBEDDINGS` is disabled in the container by default to keep deploys lighter and avoid model-download failures. The platform still works with deterministic fallback embeddings.
-- If your Render-generated public hostname differs from `book-intelligence-platform.onrender.com`, update `ALLOWED_HOSTS`, `CSRF_TRUSTED_ORIGINS`, and `CORS_ORIGINS` in the Render dashboard after the first deploy.
-
 ## UI Previews
 
 The assets below are lightweight preview placeholders. Replace them with real runtime screenshots before final submission.
@@ -171,7 +145,7 @@ curl -X POST http://127.0.0.1:8000/api/ask/ \
 ## Verification
 
 - Backend Python syntax check completed with `py_compile` across all backend `.py` files.
-- Render deployment assets added: `Dockerfile`, `docker/entrypoint.sh`, `frontend/vite.config.js`, and `render.yaml`.
+- Render deployment assets added: `Dockerfile`, `docker/entrypoint.sh`, and `frontend/vite.config.js`.
 
 ## Submission Notes
 
